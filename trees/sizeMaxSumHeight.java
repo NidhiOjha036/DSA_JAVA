@@ -63,8 +63,8 @@ public class sizeMaxSumHeight {
 
     static int height(Node root)
     {
-        if(root==null || (root.left == null || root.right == null)) return 0;
-        return 1 + Math.max(height(root.left), 0);
+        if(root==null || (root.left == null && root.right == null)) return 0;
+        return 1 + Math.max(height(root.left), height(root.right));
     }
 
     public static void main(String[] args) {
