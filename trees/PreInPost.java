@@ -66,7 +66,8 @@ public class PreInPost {
     {
         Queue<Node> q = new LinkedList<>();
         if(root != null) q.add(root);
-        while (q.size()>0) {
+        while(q.size()>0)
+        {
             Node temp = q.peek();
             if(temp.left != null) q.add(temp.left);
             if(temp.right != null) q.add(temp.right);
