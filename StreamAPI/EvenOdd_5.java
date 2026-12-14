@@ -6,7 +6,7 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 //Partition a list into even and odd
-public class EvenOdd {
+public class EvenOdd_5 {
     public static void main(String[] args) {
 
         List<Integer> list = Arrays.asList(1,2,3,4,5);
